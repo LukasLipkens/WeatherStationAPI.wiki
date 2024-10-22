@@ -5,10 +5,10 @@ Wanneer je deze API aanroept, ontvang je de meest recente gegevens van één of 
 .../api/v1/Station/Latest?stationIds={stationId}&measurementAmount={measurementAmount}
 
 ## Voorbeelden
-** Voorbeeld1:** 2 metingen van elke sensor van alle stations opvragen
+**Voorbeeld1:** 2 metingen van elke sensor van alle stations opvragen
 .../api/v1/Station/Latest?measurementAmount=2
 
-** Voorbeeld2:** 2 metingen van elke sensor van station 1 & 2 opvragen
+*Voorbeeld2:** 2 metingen van elke sensor van station 1 & 2 opvragen
 .../api/v1/Station/Latest?stationIds=1&stationIds=2&measurementAmount=2
 
 ## Resultaat
