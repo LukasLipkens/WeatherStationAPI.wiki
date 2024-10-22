@@ -11,7 +11,7 @@ Wanneer je deze API aanroept, ontvang je de meest recente gegevens van één of 
 ** Voorbeeld2:** 2 metingen van elke sensor van station 1 & 2 opvragen
 .../api/v1/Station/Latest?stationIds=1&stationIds=2&measurementAmount=2
 
-##Resultaat
+## Resultaat
 <pre>
 [
   {
