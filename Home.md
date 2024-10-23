@@ -1,5 +1,3 @@
----
-
 # API Documentatie Wiki
 
 Welkom bij de API documentatie pagina van dit project. Op deze wiki vind je een overzicht van alle beschikbare API calls die gebruikt kunnen worden binnen het project.
