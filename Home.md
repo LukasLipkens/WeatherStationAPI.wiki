@@ -1,5 +1,3 @@
-Hier is een tekstvoorstel voor de wiki van jullie GitHub-repository:
-
 ---
 
 # API Documentatie Wiki
