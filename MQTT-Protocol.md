@@ -13,7 +13,7 @@ Wanneer je subscribed op deze topic krijg je al de berichten van al de stations.
 Deze berichten bevatten berichten van al de onderstaande topics.
 
 ### Per station
-/weatherstations/{station_id}
+/weatherstations/{station_id}/#
 
 Wanneer je subscribed op deze topic krijg je enkel de berichten die relevant zijn voor het ingevulde station.
 
