@@ -27,5 +27,16 @@ Wanneer je subscribed op deze topic krijg je al de berichten die metingen bevatt
 
 Wanneer je subscribed op deze topic krijg je al de berichten die locatie gegevens bevatten van het ingevulde station
 
+## Data formaat
+De data wordt altijd verstuurd als JSON
+
+### Measurement
+{
+  "temperature(C)": 23.32,
+  "humidity(%)": 42.0625,
+  "pressure(HPa)": 1021.018
+}
+
+### Location
 
 
