@@ -1,0 +1,31 @@
+## MQTT Protocol
+
+In deze sectie vindt u de info over het dataformaat wat verstuurd wordt door de weerstations.
+
+## Topics
+
+De volgende topics worden gebruikt door het weerstation
+
+### Alle station info
+/weatherstations/#
+
+Wanneer je subscribed op deze topic krijg je al de berichten van al de stations.
+Deze berichten bevatten berichten van al de onderstaande topics.
+
+### Per station
+/weatherstations/{station_id}
+
+Wanneer je subscribed op deze topic krijg je enkel de berichten die relevant zijn voor het ingevulde station.
+
+### Metingen per station
+/weatherstations/{station_id}/measurements
+
+Wanneer je subscribed op deze topic krijg je al de berichten die metingen bevatten van het ingevulde station.
+
+### Locatie gegevens per station
+/weatherstations/{station_id}/location
+
+Wanneer je subscribed op deze topic krijg je al de berichten die locatie gegevens bevatten van het ingevulde station
+
+
+
