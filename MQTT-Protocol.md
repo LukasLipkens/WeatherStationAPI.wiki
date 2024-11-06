@@ -1,4 +1,4 @@
-``## MQTT Protocol
+## MQTT Protocol
 
 Op deze pagina vindt u de info over het dataformaat wat verstuurd wordt door de weerstations.
 
