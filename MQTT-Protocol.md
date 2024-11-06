@@ -1,6 +1,6 @@
 ## MQTT Protocol
 
-In deze sectie vindt u de info over het dataformaat wat verstuurd wordt door de weerstations.
+Op deze pagina vindt u de info over het dataformaat wat verstuurd wordt door de weerstations.
 
 ## Topics
 
