@@ -15,7 +15,7 @@ Wanneer je deze API aanroept, ontvang je de meest recente gegevens van één of 
 <pre>
 [
   {
-    "id": 1,
+    "id": "station_142b2f9336d0",
     "name": "Station A",
     "latitude": 40.7128,
     "longitude": -74.006,
@@ -54,7 +54,7 @@ Wanneer je deze API aanroept, ontvang je de meest recente gegevens van één of 
     ]
   },
   {
-    "id": 2,
+    "id": "station_4c7525b1e63c",
     "name": "Station B",
     "latitude": 34.0522,
     "longitude": -118.2437,
