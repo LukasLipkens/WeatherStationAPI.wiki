@@ -16,62 +16,43 @@ Wanneer je deze API aanroept, ontvang je de meest recente gegevens van één of 
 [
   {
     "id": "station_142b2f9336d0",
-    "name": "Station A",
-    "latitude": 40.7128,
-    "longitude": -74.006,
-    "description": "Weather station in New York",
+    "onlineStatus": "Online",
+    "batteryLevel": null,
+    "latitude": 50.928815967438155,
+    "longitude": 5.395283301180942,
+    "name": "ikwilfietsen",
+    "description": null,
     "sensors": [
       {
         "id": 1,
-        "unit": "Celsius",
-        "type": "Temperature",
+        "unit": "C",
+        "type": "temperature",
         "measurements": [
           {
-            "timestamp": "2024-10-15T13:31:17.1232085",
-            "value": 22.5
-          },
-          {
-            "timestamp": "2024-10-14T13:31:17.1232072",
-            "value": 23.5
+            "timestamp": "2024-11-27T13:50:56.6789852",
+            "sensorValue": "24.08"
           }
         ]
       },
       {
         "id": 2,
         "unit": "%",
-        "type": "Humidity",
+        "type": "humidity",
         "measurements": [
           {
-            "timestamp": "2024-10-15T13:31:17.1232087",
-            "value": 58
-          },
-          {
-            "timestamp": "2024-10-14T13:31:17.1232082",
-            "value": 60
+            "timestamp": "2024-11-27T13:50:56.7168103",
+            "sensorValue": "44.29395"
           }
         ]
-      }
-    ]
-  },
-  {
-    "id": "station_4c7525b1e63c",
-    "name": "Station B",
-    "latitude": 34.0522,
-    "longitude": -118.2437,
-    "description": "Weather station in Los Angeles",
-    "sensors": [
+      },
       {
-        "id": 1,
-        "unit": "Celsius",
-        "type": "Temperature",
+        "id": 3,
+        "unit": "HPa",
+        "type": "pressure",
         "measurements": [
           {
-            "timestamp": "2024-10-16T07:31:17.1232093",
-            "value": 18.2
-          },
-          {
-            "timestamp": "2024-10-14T13:31:17.1232089",
-            "value": 19.2
+            "timestamp": "2024-11-27T13:50:56.754758",
+            "sensorValue": "1028.425"
           }
         ]
       }
