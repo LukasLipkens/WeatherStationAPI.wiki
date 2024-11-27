@@ -12,7 +12,7 @@ Wanneer je deze API aanroept, ontvang je een lijst van alle stations, inclusief 
     "onlineStatus": "Online",
     "latitude": 50.928815967438155,
     "longitude": 5.395283301180942,
-    "name": "station 1",
+    "name": "ikwilfietsen",
     "description": null
   },
   {
