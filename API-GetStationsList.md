@@ -7,19 +7,30 @@ Wanneer je deze API aanroept, ontvang je een lijst van alle stations, inclusief 
 ## Resultaat
 <pre>
 [
+[
   {
-    "id": 1,
-    "name": "Station A",
-    "latitude": 40.7128,
-    "longitude": -74.006,
-    "description": "Weather station in New York"
+    "id": "station_142b2f9336d0",
+    "onlineStatus": "Online",
+    "latitude": 50.928815967438155,
+    "longitude": 5.395283301180942,
+    "name": "station 1",
+    "description": null
   },
   {
-    "id": 2,
-    "name": "Station B",
-    "latitude": 34.0522,
-    "longitude": -118.2437,
-    "description": "Weather station in Los Angeles"
+    "id": "station_4c7525b1e63c",
+    "onlineStatus": "Online",
+    "latitude": 50.928815967438155,
+    "longitude": 5.395283301180942,
+    "name": null,
+    "description": null
+  },
+  {
+    "id": "station_d4d4da9d6754",
+    "onlineStatus": "Online",
+    "latitude": 50.928815967438155,
+    "longitude": 5.395283301180942,
+    "name": null,
+    "description": null
   }
 ]
 </pre>
