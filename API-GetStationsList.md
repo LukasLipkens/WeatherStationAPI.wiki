@@ -7,7 +7,6 @@ Wanneer je deze API aanroept, ontvang je een lijst van alle stations, inclusief 
 ## Resultaat
 <pre>
 [
-[
   {
     "id": "station_142b2f9336d0",
     "onlineStatus": "Online",
