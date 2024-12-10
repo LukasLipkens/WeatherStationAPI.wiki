@@ -27,6 +27,11 @@ Wanneer je subscribed op deze topic krijg je al de berichten die metingen bevatt
 
 Wanneer je subscribed op deze topic krijg je al de berichten die locatie gegevens bevatten van het ingevulde station
 
+### Info gegevens per station 
+/weatherstations/{station_id}/info
+
+Wanneer je subscribed op deze topic krijg je al de berichten die info gegevens bevatten van het ingevulde station
+
 ## Data formaat
 De data wordt altijd verstuurd als JSON
 
