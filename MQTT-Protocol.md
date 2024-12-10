@@ -40,6 +40,18 @@ De data wordt altijd verstuurd als JSON
 </pre>
 
 ### Location
+<pre>
+{
+  "latitude": 50.928815967438155,
+  "longitude": 5.395283301180942
+}
+</pre>
+
+### Info 
+{
+  "name": "ucll-station",
+  "password": "eloict1234"
+}
 Work in progress
 
 
