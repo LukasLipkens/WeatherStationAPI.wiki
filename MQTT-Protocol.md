@@ -51,7 +51,7 @@ De data wordt altijd verstuurd als JSON
 <pre>
 {
   "name": "ucll-station",
-  "password": "eloict1234"
+  "password": "password"
 }
 </pre>
 
