@@ -48,10 +48,13 @@ De data wordt altijd verstuurd als JSON
 </pre>
 
 ### Info 
+<pre>
 {
   "name": "ucll-station",
   "password": "eloict1234"
 }
+</pre>
+
 Work in progress
 
 
